@@ -170,7 +170,7 @@ Upon termination, your right to use the App ceases immediately. Data will be han
 17. Privacy
 Your use of the App is also governed by our Privacy Policy, which is incorporated by reference into these Terms. By using the App, you consent to the data practices described in our Privacy Policy.
 
-Privacy Policy URL: https://vyop.in/privacy-policy
+Privacy Policy URL: https://vyop.in/privacy
 
 18. Changes to Terms
 We may update these Terms of Service from time to time. Changes will be posted with an updated "Last updated" date. We will notify users of significant changes through in-app notifications where possible. Continued use of the App after changes constitutes acceptance of the updated Terms.

@@ -25,7 +25,7 @@ function isBoundary(line: string) {
 }
 
 function renderInline(text: string) {
-  return text.split(/(vyop4shop@gmail\.com|https:\/\/vyop\.in(?:\/privacy-policy)?)/g).map((part, index) => {
+  return text.split(/(vyop4shop@gmail\.com|https:\/\/vyop\.in(?:\/privacy(?:-policy)?)?)/g).map((part, index) => {
     if (part === "vyop4shop@gmail.com") {
       return (
         <a key={index} href="mailto:vyop4shop@gmail.com" className="font-medium text-[var(--brand-primary)] hover:underline">
@@ -128,12 +128,12 @@ export default function LegalDocument({ text }: LegalDocumentProps) {
         index++;
       }
 
-      blocks.push(<Callout key={`warning-${index}`} tone="warning" title={`⚠️ ${titleLine}`} lines={warningLines} />);
+      blocks.push(<Callout key={`warning-${blocks.length}`} tone="warning" title={`⚠️ ${titleLine}`} lines={warningLines} />);
       continue;
     }
 
     if (line.startsWith("Important exception")) {
-      blocks.push(<Callout key={`important-${index}`} tone="neutral" lines={[line]} />);
+      blocks.push(<Callout key={`important-${blocks.length}`} tone="neutral" lines={[line]} />);
       index++;
       continue;
     }
@@ -152,13 +152,13 @@ export default function LegalDocument({ text }: LegalDocumentProps) {
         index++;
       }
 
-      blocks.push(<Callout key={`success-${index}`} tone="success" lines={successLines} />);
+      blocks.push(<Callout key={`success-${blocks.length}`} tone="success" lines={successLines} />);
       continue;
     }
 
     if (isMajorHeading(line)) {
       blocks.push(
-        <h2 key={`h2-${index}`} className="mt-10 border-t border-gray-200 pt-5 text-xl font-bold text-gray-950">
+        <h2 key={`h2-${blocks.length}`} className="mt-10 border-t border-gray-200 pt-5 text-xl font-bold text-gray-950">
           {renderInline(line)}
         </h2>
       );
@@ -168,7 +168,7 @@ export default function LegalDocument({ text }: LegalDocumentProps) {
 
     if (isMinorHeading(line)) {
       blocks.push(
-        <h3 key={`h3-${index}`} className="mt-5 text-base font-bold text-gray-950">
+        <h3 key={`h3-${blocks.length}`} className="mt-5 text-base font-bold text-gray-950">
           {renderInline(line)}
         </h3>
       );
@@ -184,13 +184,13 @@ export default function LegalDocument({ text }: LegalDocumentProps) {
         index++;
       }
 
-      blocks.push(<TableBlock key={`table-${index}`} rows={rows} />);
+      blocks.push(<TableBlock key={`table-${blocks.length}`} rows={rows} />);
       continue;
     }
 
     if (line.endsWith(":")) {
       blocks.push(
-        <p key={`p-${index}`} className="my-4 leading-7 text-gray-700">
+        <p key={`p-${blocks.length}`} className="my-4 leading-7 text-gray-700">
           {renderInline(line)}
         </p>
       );
@@ -206,7 +206,7 @@ export default function LegalDocument({ text }: LegalDocumentProps) {
       }
 
       if (listItems.length > 0) {
-        blocks.push(<ListBlock key={`list-${index}`} items={listItems} />);
+        blocks.push(<ListBlock key={`list-${blocks.length}`} items={listItems} />);
       }
 
       continue;
@@ -223,7 +223,7 @@ export default function LegalDocument({ text }: LegalDocumentProps) {
     }
 
     blocks.push(
-      <p key={`p-${index}`} className="my-4 leading-7 text-gray-700">
+      <p key={`p-${blocks.length}`} className="my-4 leading-7 text-gray-700">
         {renderInline(paragraphLines.join(" "))}
       </p>
     );

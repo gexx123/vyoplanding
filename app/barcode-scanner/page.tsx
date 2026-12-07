@@ -149,7 +149,7 @@ const useCases = [
     icon: "📚",
     title: "Stationery & Book Stores",
     desc: "Scan ISBN barcodes from books and stationery packaging. Fast student rush-hour billing with phone camera.",
-    link: "/solutions/stationery-books",
+    link: "/solutions/stationery-bookshop",
   },
 ];
 

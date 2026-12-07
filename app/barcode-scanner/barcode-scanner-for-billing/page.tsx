@@ -306,7 +306,7 @@ export default function BarcodeScannerForBillingPage() {
               { icon: "🔧", name: "Hardware & Sanitary", link: "/solutions/hardware-sanitary" },
               { icon: "📱", name: "Mobile & Electronics", link: "/solutions/electronics-mobile" },
               { icon: "🍽️", name: "Restaurant & Cafe", link: "/solutions/restaurant-cafe" },
-              { icon: "📚", name: "Stationery & Books", link: "/solutions/stationery-books" },
+              { icon: "📚", name: "Stationery & Books", link: "/solutions/stationery-bookshop" },
             ].map((biz, i) => (
               <Link
                 key={i}

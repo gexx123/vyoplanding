@@ -42,6 +42,11 @@ const nextConfig: NextConfig = {
         destination: "/privacy",
         permanent: true,
       },
+      {
+        source: "/solutions/stationery-books",
+        destination: "/solutions/stationery-bookshop",
+        permanent: true,
+      },
     ];
   },
 };

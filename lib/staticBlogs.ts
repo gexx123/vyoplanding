@@ -615,9 +615,9 @@ export const staticBlogs: StaticBlogPost[] = [
   {
     slug: 'thermal-printer-for-billing-guide',
     title: 'Thermal Printer for Bill Printing: 2-Inch vs 3-Inch, Bluetooth vs USB (2026 Buying Guide)',
-    metaTitle: 'Best Thermal Printer for Billing in India: 2-Inch vs 3-Inch Guide',
+    metaTitle: 'Best Thermal Printer for Billing in India (2026): 58mm vs 80mm & Price',
     metaDescription:
-      'Complete guide to choosing the best thermal bill printer for retail shops and restaurants in India. Compare 58mm (2-inch) vs 80mm (3-inch), Bluetooth vs USB, and paper roll costs.',
+      'Compare the best Bluetooth & USB thermal bill printers for Indian shops (₹1,500–₹6,000). 2-inch vs 3-inch width, ₹10–₹15 roll cost & Android mobile setup.',
     focusKeyword: 'thermal printer for billing',
     secondaryKeywords:
       'best thermal printer for shop, bluetooth thermal printer for billing, 2 inch vs 3 inch thermal printer, pos thermal bill printer india, wireless thermal printer for mobile',
@@ -689,6 +689,100 @@ export const staticBlogs: StaticBlogPost[] = [
         <h3 class="text-lg font-bold text-amber-950 mb-2">⚡ Start Printing Bills with Zero Hassle</h3>
         <p class="text-sm text-amber-900 leading-relaxed mb-2">
           Connect your existing thermal printer to Vyop today. Download the free app on <a href="https://play.google.com/store/apps/details?id=com.vyop.app" target="_blank" rel="noopener noreferrer" class="font-bold underline">Google Play Store</a>.
+        </p>
+      </div>
+    `,
+  },
+  {
+    slug: 'daily-cash-tally-denomination-guide-for-shops',
+    title: 'Daily Cash Tally & Note Counting Guide for Shopkeepers: Opening Float, Closing Check & Deposit Slip',
+    metaTitle: 'Daily Cash Tally & Note Counting Guide for Shopkeepers (2026)',
+    metaDescription:
+      'Step-by-step daily cash counter and denomination tally guide for Indian retail shops. Learn the opening float formula, fix cash drawer mismatches, and auto-reconcile UPI, cash & udhar.',
+    focusKeyword: 'daily cash tally guide for shops',
+    secondaryKeywords:
+      'cash calculator, cash tally calculator, cash denomination calculator, note counting online, shop cash closing register, opening cash float formula, cash drawer reconciliation',
+    category: 'Shop Operations & Accounts',
+    author: 'Vyop Retail Team',
+    authorTitle: 'Retail Operations Specialist',
+    date: '2026-12-20T10:00:00.000Z',
+    status: 'Published',
+    excerpt:
+      'Close your shop counter in under 3 minutes without register errors. Learn the exact denomination tally workflow, opening cash float formula, and how to catch missing cash expenses or udhar entries.',
+    image: '/blog/how-to-create-free-website-for-shop.jpg',
+    imageAltText: 'Shopkeeper tallying daily cash notes and coins at store closing',
+    views: 0,
+    content: `
+      <div class="p-6 mb-8 rounded-3xl bg-gradient-to-r from-amber-500/10 via-amber-500/5 to-transparent border border-amber-300/80">
+        <h3 class="text-xl font-bold text-gray-900 mb-2">💵 Quick Rule: Separate Starting Change Before Counting Sales</h3>
+        <p class="text-sm md:text-base text-gray-700 leading-relaxed mb-0">
+          To find real daily cash sales without mixing up change, use this formula: <strong>Net Day Cash Sales = Total Cash in Drawer − Opening Cash Float</strong>. You can use our <a href="/tools/cash-counter"><strong>Free Cash Calculator &amp; Tally Counter</strong></a> to multiply ₹500 to ₹1 coins automatically and print a bank deposit slip in 30 seconds.
+        </p>
+      </div>
+
+      <h2>Step 1: Sort &amp; Count Currency Denominations From Largest to Smallest</h2>
+      <p>Trying to add loose notes on a normal pocket calculator leads to miscounts whenever a customer interrupts you at the counter. Instead, sort your drawer into stacks by note value first:</p>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-gray-200 rounded-xl overflow-hidden text-sm">
+          <thead class="bg-gray-100 text-gray-800 font-bold">
+            <tr>
+              <th class="p-3 border border-gray-200">Denomination</th>
+              <th class="p-3 border border-gray-200">Example Closing Count</th>
+              <th class="p-3 border border-gray-200">Subtotal (₹)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-gray-200 font-semibold">₹500 Notes</td>
+              <td class="p-3 border border-gray-200">18 notes</td>
+              <td class="p-3 border border-gray-200 font-bold">₹9,000</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-gray-200 font-semibold">₹200 Notes</td>
+              <td class="p-3 border border-gray-200">12 notes</td>
+              <td class="p-3 border border-gray-200 font-bold">₹2,400</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-gray-200 font-semibold">₹100 &amp; ₹50 Notes</td>
+              <td class="p-3 border border-gray-200">25 × ₹100 + 20 × ₹50</td>
+              <td class="p-3 border border-gray-200 font-bold">₹3,500</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-gray-200 font-semibold">₹20, ₹10 Notes &amp; Coins (₹5, ₹2, ₹1)</td>
+              <td class="p-3 border border-gray-200">30 × ₹20 + 45 × ₹10 + ₹180 coins</td>
+              <td class="p-3 border border-gray-200 font-bold">₹1,230</td>
+            </tr>
+            <tr class="bg-amber-50/70">
+              <td class="p-3 border border-gray-200 font-bold text-gray-900">Gross Drawer Cash Total</td>
+              <td class="p-3 border border-gray-200">—</td>
+              <td class="p-3 border border-gray-200 font-extrabold text-amber-800">₹16,130</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>If you started the morning with <strong>₹1,500 opening change (petty cash float)</strong>, subtract ₹1,500 from ₹16,130. Your true <strong>Net Day Cash Sales = ₹14,630</strong>, while ₹1,500 stays back in the drawer for tomorrow morning.</p>
+
+      <h2>Step 2: Check These 4 Common Reasons Your Cash Drawer Doesn't Match</h2>
+      <p>If your counted cash is lower or higher than your total daily bills, check these four items before assuming a shortage:</p>
+      <ol>
+        <li><strong>Small Daily Cash Expenses Paid From the Drawer:</strong> Tea, auto freight, packaging bags, or staff advance taken directly from the cash box without being written down (₹150–₹500/day disappears silently if unlogged).</li>
+        <li><strong>Split UPI + Cash Payments:</strong> A customer with a ₹1,200 bill paid ₹700 via PhonePe/GPay and ₹500 in cash, but the entire bill was marked as Cash or UPI.</li>
+        <li><strong>Cash Udhar Recovery Mixed In:</strong> A regular buyer cleared ₹1,000 old credit in cash at the counter—so drawer cash is higher than today's fresh sales bills.</li>
+        <li><strong>Missing Return / Exchange Receipts:</strong> A ₹350 refund was handed back in cash without deducting the returned item from the day's sales log.</li>
+      </ol>
+
+      <h2>Step 3: Manual Cash Tally vs. Automatic Counter Reconciliation</h2>
+      <p>Even with a fast denomination calculator, writing up totals on paper at 10 PM takes 15–20 minutes when Cash, UPI QR screenshots, and Udhar payments are tracked separately. Moving to a mobile POS system keeps every rupee separated automatically throughout the day:</p>
+      <ul>
+        <li><strong>Instant Cash Counter &amp; Deposit Slip:</strong> Need to count cash today? Open our <a href="/tools/cash-counter"><strong>Online Cash Denomination Counter</strong></a>, enter note counts, share the WhatsApp closing slip, or print a bank deposit summary.</li>
+        <li><strong>Need Clean Customer Bills?</strong> Generate watermark-free GST receipts anytime with our <a href="/tools/invoice-generator"><strong>Free Online Invoice Generator</strong></a>.</li>
+        <li><strong>Want Zero Closing Math?</strong> With the <a href="/pos-app"><strong>Vyop Mobile POS App</strong></a>, every voice/barcode bill records whether it was Cash, UPI, or Udhar—and even small expenses like <em>"100 rs freight"</em> log via voice straight into your daily closing report.</li>
+      </ul>
+
+      <div class="p-6 my-8 rounded-3xl bg-amber-50 border border-amber-300">
+        <h3 class="text-lg font-bold text-amber-950 mb-2">📱 Tally Cash, UPI &amp; Udhar Automatically Every Night</h3>
+        <p class="text-sm text-amber-900 leading-relaxed mb-2">
+          Stop guessing where ₹300 went at closing time. Try Vyop free for mobile barcode billing, voice expense logging, and digital udhar khata on <a href="https://play.google.com/store/apps/details?id=com.vyop.app" target="_blank" rel="noopener noreferrer" class="font-bold underline">Google Play Store</a>.
         </p>
       </div>
     `,

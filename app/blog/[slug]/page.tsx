@@ -82,16 +82,21 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   }
 
   const url = `https://vyop.in/blog/${slug}`;
+  const rawTitle = (blog.metaTitle || blog.title || 'Blog').trim();
+  const cleanBaseTitle = rawTitle.replace(/\s*\|\s*Vyop(?:\s+POS)?\s*$/i, '').trim();
+  const finalTitle = `${cleanBaseTitle} | Vyop`;
 
   return {
-    title: `${blog.metaTitle || blog.title} | Vyop`,
+    title: {
+      absolute: finalTitle,
+    },
     description: blog.metaDescription || blog.excerpt,
     keywords: blog.focusKeyword + (blog.secondaryKeywords ? `, ${blog.secondaryKeywords}` : ''),
     alternates: {
       canonical: url,
     },
     openGraph: {
-      title: blog.metaTitle || blog.title,
+      title: finalTitle,
       description: blog.metaDescription || blog.excerpt,
       url: url,
       siteName: 'Vyop',
@@ -109,7 +114,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     },
     twitter: {
       card: 'summary_large_image',
-      title: blog.metaTitle || blog.title,
+      title: finalTitle,
       description: blog.metaDescription || blog.excerpt,
       images: [getOptimizedOgImage(blog.image)],
       creator: '@vyop_ai',

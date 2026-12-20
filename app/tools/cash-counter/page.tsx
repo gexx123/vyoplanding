@@ -85,8 +85,26 @@ export default function CashCounterPage() {
         {/* Interactive Calculator */}
         <CashCounterClient />
 
+        {/* CTA to Vyop POS */}
+        <div className="p-8 rounded-3xl bg-white border border-gray-200 shadow-md text-center mb-10 no-print">
+          <h2 className="text-2xl font-bold mb-3 font-display text-gray-900">
+            Reconcile Cash, UPI &amp; Udhar Automatically with Vyop POS
+          </h2>
+          <p className="text-gray-600 max-w-xl mx-auto mb-6 text-sm leading-relaxed">
+            Vyop POS automatically tracks cash payments, UPI QR transactions, customer udhar (credit), and card settlements on your phone. Free to start with ₹999/yr Pro cloud sync.
+          </p>
+          <a
+            href="https://play.google.com/store/apps/details?id=com.vyop.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-amber-600 text-white font-bold text-sm hover:bg-amber-700 transition-colors shadow-lg"
+          >
+            Download Vyop Free on Google Play →
+          </a>
+        </div>
+
         {/* Guide & FAQs (SSR) */}
-        <div className="bg-white rounded-3xl p-6 md:p-10 border border-gray-200 shadow-sm mb-10 space-y-6 no-print">
+        <div className="bg-white rounded-3xl p-6 md:p-10 border border-gray-200 shadow-sm space-y-6 no-print">
           <div>
             <h2 className="text-xl md:text-2xl font-bold font-display text-gray-900 mb-3">
               How to Tally Daily Cash at Store Closing
@@ -106,24 +124,6 @@ export default function CashCounterPage() {
               </div>
             ))}
           </div>
-        </div>
-
-        {/* CTA to Vyop POS */}
-        <div className="p-8 rounded-3xl bg-white border border-gray-200 shadow-md text-center no-print">
-          <h2 className="text-2xl font-bold mb-3 font-display text-gray-900">
-            Reconcile Cash, UPI &amp; Udhar Automatically with Vyop POS
-          </h2>
-          <p className="text-gray-600 max-w-xl mx-auto mb-6 text-sm leading-relaxed">
-            Vyop POS automatically tracks cash payments, UPI QR transactions, customer udhar (credit), and card settlements on your phone. Free to start with ₹999/yr Pro cloud sync.
-          </p>
-          <a
-            href="https://play.google.com/store/apps/details?id=com.vyop.app"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-amber-600 text-white font-bold text-sm hover:bg-amber-700 transition-colors shadow-lg"
-          >
-            Download Vyop Free on Google Play →
-          </a>
         </div>
       </section>
 

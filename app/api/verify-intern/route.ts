@@ -83,7 +83,7 @@ export async function GET(request: Request) {
     // 3. Return not found
     return NextResponse.json({
       verified: false,
-      message: `No active record found for "${cleanQuery}". Please check the ID or contact support at vyop4shop@gmail.com.`,
+      message: `No active record found for "${cleanQuery}". Please check the ID or contact support at support@vyop.in or vyop4shop@gmail.com.`,
     }, { status: 404 });
 
   } catch (error: any) {

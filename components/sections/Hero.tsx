@@ -102,7 +102,7 @@ export default function Hero() {
               className="gradient-text leading-[1.1] text-4xl md:text-5xl lg:text-6xl"
             >
               Turn Your Phone into a Barcode Scanner
-            </span>
+            </span>{" "}
             <span className="text-xl md:text-2xl lg:text-3xl font-bold text-gray-800 tracking-normal mt-1">
               AI Voice Invoicing, Barcode POS &amp; Free Online Store
             </span>
@@ -201,7 +201,9 @@ export default function Hero() {
 
             {/* Watch Demo */}
             <a
-              href="#demo"
+              href="https://youtu.be/CW2HLJxGcnQ?si=dNypuQcIaXofEijb"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-7 py-4 rounded-[14px] font-medium transition-all duration-200 hover:border-[var(--border-medium)]"
               style={{
                 background: "var(--bg-base)",

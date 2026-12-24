@@ -37,13 +37,21 @@ export default function ContactUs() {
               </svg>
             </div>
             <h3 className="text-2xl font-bold text-gray-900 mb-2">Email Us</h3>
-            <p className="text-gray-500 mb-6">Drop us a line and we'll get back to you as soon as possible.</p>
-            <a 
-              href="mailto:vyop4shop@gmail.com"
-              className="inline-block px-6 py-3 bg-gray-900 text-white font-bold rounded-full hover:bg-gray-800 transition-colors"
-            >
-              vyop4shop@gmail.com
-            </a>
+            <p className="text-gray-500 mb-6">Drop us a line and we&apos;ll get back to you as soon as possible.</p>
+            <div className="flex flex-col items-center gap-3">
+              <a 
+                href="mailto:support@vyop.in"
+                className="inline-block px-6 py-3 bg-gray-900 text-white font-bold rounded-full hover:bg-gray-800 transition-colors"
+              >
+                support@vyop.in
+              </a>
+              <a 
+                href="mailto:vyop4shop@gmail.com"
+                className="text-sm font-semibold text-gray-600 hover:text-gray-900 hover:underline transition-colors"
+              >
+                vyop4shop@gmail.com
+              </a>
+            </div>
           </div>
 
           {/* WhatsApp Card */}

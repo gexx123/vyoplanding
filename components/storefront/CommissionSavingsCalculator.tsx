@@ -89,8 +89,7 @@ export default function CommissionSavingsCalculator() {
             className="text-3xl md:text-5xl font-extrabold text-gray-900 mb-4"
             style={{ fontFamily: "var(--font-display)" }}
           >
-            Calculate How Much You Save on{" "}
-            <span className="gradient-text">0% Commission</span>
+            Calculate How Much You Save on <span className="gradient-text">0% Commission</span>
           </h2>
           <p className="text-base md:text-lg text-gray-600 font-body">
             See exactly how much hard-earned profit food aggregators, quick-commerce apps, and paid website builders take from your shop every year.

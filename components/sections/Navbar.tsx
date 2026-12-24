@@ -224,12 +224,32 @@ export default function Navbar() {
 
         {/* Desktop Actions */}
         <div className="hidden md:flex items-center gap-3">
-          <Link
-            href="/internship#verify"
-            className="inline-flex items-center px-4 py-2 rounded-full text-xs font-bold border border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 transition-colors"
+          <a
+            href="https://play.google.com/store/apps/details?id=com.vyop.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black text-white text-xs font-bold transition-all duration-200 hover:scale-[1.03] shadow-sm"
           >
-            Verify Certificate
-          </Link>
+            <svg className="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M3.609 1.814L13.792 12 3.61 22.186a1.597 1.597 0 01-.61-.926V2.74c0-.363.15-.71.61-.926z"
+                fill="#00C1A6"
+              />
+              <path
+                d="M17.18 8.613l-3.388 3.387 3.388 3.387 3.827-2.187c1.09-.623 1.09-1.642 0-2.265l-3.827-2.322z"
+                fill="#FFBA00"
+              />
+              <path
+                d="M3.609 1.814L15.352 8.52 13.792 12 3.609 1.814z"
+                fill="#00E676"
+              />
+              <path
+                d="M3.609 22.186L13.792 12l1.56 3.48-11.743 6.706z"
+                fill="#FF3D00"
+              />
+            </svg>
+            <span>Google Play</span>
+          </a>
 
           <a
             href="https://vyop.shop/"
@@ -350,25 +370,34 @@ export default function Navbar() {
                 );
               })}
 
-              <Link
-                href="/internship#verify"
-                onClick={() => setMobileOpen(false)}
-                className="text-sm font-bold text-emerald-700 py-2 border-y border-gray-100 flex items-center justify-between"
-              >
-                <span>Verify Internship Certificate</span>
-                <span className="text-xs bg-emerald-100 px-2 py-0.5 rounded-full">Official</span>
-              </Link>
-
               <a
                 href="https://play.google.com/store/apps/details?id=com.vyop.app"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-2 inline-flex items-center justify-center px-6 py-3 rounded-[12px] bg-black text-white transition-all duration-200 hover:scale-[1.03] self-center w-full"
+                className="mt-2 inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-[12px] bg-black text-white transition-all duration-200 hover:scale-[1.03] self-center w-full"
                 style={{
                   boxShadow: "0 4px 14px rgba(0,0,0,0.15)",
                 }}
               >
-                <div className="text-center flex flex-col justify-center">
+                <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M3.609 1.814L13.792 12 3.61 22.186a1.597 1.597 0 01-.61-.926V2.74c0-.363.15-.71.61-.926z"
+                    fill="#00C1A6"
+                  />
+                  <path
+                    d="M17.18 8.613l-3.388 3.387 3.388 3.387 3.827-2.187c1.09-.623 1.09-1.642 0-2.265l-3.827-2.322z"
+                    fill="#FFBA00"
+                  />
+                  <path
+                    d="M3.609 1.814L15.352 8.52 13.792 12 3.609 1.814z"
+                    fill="#00E676"
+                  />
+                  <path
+                    d="M3.609 22.186L13.792 12l1.56 3.48-11.743 6.706z"
+                    fill="#FF3D00"
+                  />
+                </svg>
+                <div className="text-left flex flex-col justify-center">
                   <div className="text-[9px] leading-[1.1] font-medium" style={{ color: "rgba(255,255,255,0.8)", fontFamily: "var(--font-body)", letterSpacing: "0.5px" }}>
                     GET IT ON
                   </div>

@@ -31,7 +31,11 @@ export default function HelpCenter() {
     },
     {
       q: "Is my data safe?",
-      a: "Yes, your data is securely stored in the cloud. Even if you lose your phone, simply log into your Vyop account on a new device and all your bills and inventory will instantly appear."
+      a: "Yes, your data is securely stored in the cloud with AES-256-GCM encryption. Even if you lose your phone, simply log into your Vyop account on a new device and enter your Sync Password to restore your bills and inventory."
+    },
+    {
+      q: "What is your subscription, cancellation & refund policy?",
+      a: "Vyop offers a free local-first tier so you can test billing, barcode scanning, and inventory before upgrading. Paid cloud-sync subscriptions can be cancelled anytime from Account Settings (your Pro access stays active until the end of your current billing period). Because software and cloud resources are provisioned immediately upon activation, paid subscription fees are non-refundable (and no prorated mid-cycle refunds are issued), except where required by law or for verified duplicate charges."
     }
   ];
 
@@ -65,10 +69,10 @@ export default function HelpCenter() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a 
-              href="mailto:vyop4shop@gmail.com"
+              href="mailto:support@vyop.in"
               className="px-6 py-3 bg-gray-900 text-white font-bold rounded-full hover:bg-gray-800 transition-colors"
             >
-              Email Support
+              Email Support (support@vyop.in)
             </a>
             <a 
               href="https://wa.me/919649059592"
@@ -79,6 +83,12 @@ export default function HelpCenter() {
               WhatsApp Us
             </a>
           </div>
+          <p className="text-xs text-gray-500 mt-4">
+            Alternate email:{" "}
+            <a href="mailto:vyop4shop@gmail.com" className="font-semibold underline hover:text-gray-800">
+              vyop4shop@gmail.com
+            </a>
+          </p>
         </div>
       </section>
 

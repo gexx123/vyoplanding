@@ -509,7 +509,11 @@ export default function WorkWithUsPage() {
                 <div className="p-6 bg-gray-50 rounded-2xl border border-gray-200 text-left max-w-md mx-auto space-y-3">
                   <div className="font-bold text-gray-900 text-sm">Need immediate onboarding?</div>
                   <p className="text-xs text-gray-600">
-                    Send your name & resume to{" "}
+                    Send your name &amp; resume to{" "}
+                    <a href="mailto:support@vyop.in" className="text-[var(--brand-primary)] font-bold underline">
+                      support@vyop.in
+                    </a>{" "}
+                    or{" "}
                     <a href="mailto:vyop4shop@gmail.com" className="text-[var(--brand-primary)] font-bold underline">
                       vyop4shop@gmail.com
                     </a>{" "}

@@ -147,9 +147,14 @@ export default function Careers() {
                 <p className="font-bold text-gray-900 text-sm mb-1">Direct Contact:</p>
                 <p className="text-xs text-gray-600">
                   Please email your resume to{" "}
+                  <a href="mailto:support@vyop.in" className="text-[var(--brand-primary)] font-bold hover:underline">
+                    support@vyop.in
+                  </a>{" "}
+                  (or{" "}
                   <a href="mailto:vyop4shop@gmail.com" className="text-[var(--brand-primary)] font-bold hover:underline">
                     vyop4shop@gmail.com
-                  </a>{" "}
+                  </a>
+                  ){" "}
                   or message our team on WhatsApp at{" "}
                   <a href="https://wa.me/919649059592" className="text-emerald-600 font-bold hover:underline">
                     +91 96490 59592

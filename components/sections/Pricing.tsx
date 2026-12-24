@@ -22,7 +22,7 @@ export default function Pricing({ onUpgradeClick }: PricingProps) {
             className="text-4xl md:text-5xl font-extrabold text-[var(--text-primary)] mb-6 leading-tight"
             style={{ fontFamily: "var(--font-display)" }}
           >
-            Invest in your business <br className="hidden md:block" />
+            Invest in your business <br className="hidden md:block" />{" "}
             <span className="text-[var(--brand-primary)]">starting at ₹49 / month</span>
           </motion.h2>
           

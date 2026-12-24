@@ -136,7 +136,7 @@ export default function AppDownloadBar() {
             className="text-xs truncate"
             style={{ color: "var(--text-secondary)" }}
           >
-            {isIOS ? "Free Barcode Billing & Store ⭐ 5.0" : "Free Barcode Billing App ⭐ 5.0"}
+            {isIOS ? "Free Barcode Billing & Store ⭐ 4.8" : "Free Barcode Billing App ⭐ 4.8"}
           </p>
         </div>
 

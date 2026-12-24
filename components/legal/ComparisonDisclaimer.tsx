@@ -34,6 +34,10 @@ export default function ComparisonDisclaimer({
 
       <p className="text-gray-400">
         <strong>Notice to Rights Holders:</strong> We strive for 100% factual accuracy, fairness, and transparency. If you represent any brand referenced on this page and believe any data point is outdated, inaccurate, or requires correction, please write to us at{" "}
+        <a href="mailto:support@vyop.in" className="text-gray-700 underline font-semibold hover:text-black">
+          support@vyop.in
+        </a>{" "}
+        or{" "}
         <a href="mailto:vyop4shop@gmail.com" className="text-gray-700 underline font-semibold hover:text-black">
           vyop4shop@gmail.com
         </a>

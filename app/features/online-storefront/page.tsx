@@ -474,8 +474,7 @@ export default function OnlineStorefrontFeaturePage() {
             className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-gray-900 mb-4 sm:mb-6 leading-tight px-1"
             style={{ fontFamily: "var(--font-display)" }}
           >
-            Create a Live Online Store Website for Your Shop{" "}
-            <span className="gradient-text">in Seconds</span>
+            Create a Live Online Store Website for Your Shop <span className="gradient-text">in Seconds</span>
           </h2>
 
           {/* AEO Direct Answer Paragraph */}

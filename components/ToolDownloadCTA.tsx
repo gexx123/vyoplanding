@@ -83,7 +83,7 @@ export default function ToolDownloadCTA({ toolName, appFeature }: ToolDownloadCT
         {/* Trust badges */}
         <div className="relative z-10 flex items-center justify-center sm:justify-start gap-4 mt-5 pt-4 border-t border-white/10">
           <span className="text-white/50 text-xs flex items-center gap-1">
-            <span className="text-yellow-400">★</span> 5.0 Rating
+            <span className="text-yellow-400">★</span> 4.8 Rating
           </span>
           <span className="text-white/30">·</span>
           <span className="text-white/50 text-xs">100% Free</span>

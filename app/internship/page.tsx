@@ -432,6 +432,10 @@ export default function InternshipPage() {
               <p className="text-sm text-red-700 max-w-md mx-auto">{verificationError}</p>
               <p className="text-xs text-red-500 mt-3">
                 If you believe this is an error, please email us at{" "}
+                <a href="mailto:support@vyop.in" className="font-bold underline">
+                  support@vyop.in
+                </a>{" "}
+                or{" "}
                 <a href="mailto:vyop4shop@gmail.com" className="font-bold underline">
                   vyop4shop@gmail.com
                 </a>
@@ -684,6 +688,10 @@ export default function InternshipPage() {
                   <ul className="text-xs text-gray-600 space-y-2 list-disc list-inside">
                     <li>
                       Email your latest Resume / Portfolio to{" "}
+                      <a href="mailto:support@vyop.in" className="text-[var(--brand-primary)] font-bold underline">
+                        support@vyop.in
+                      </a>{" "}
+                      or{" "}
                       <a href="mailto:vyop4shop@gmail.com" className="text-[var(--brand-primary)] font-bold underline">
                         vyop4shop@gmail.com
                       </a>

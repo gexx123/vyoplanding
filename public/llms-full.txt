@@ -135,5 +135,5 @@ Vyop is architected for international retail commerce with configurable localize
 - **United Arab Emirates & Saudi Arabia**: FTA 5% VAT and ZATCA 15% VAT compliance.
 - **India**: Comprehensive GST compliance (CGST, SGST, IGST, HSN lookup, GSTR-1/3B JSON export).
 
-For developer inquiries and agent integrations, contact `vyop4shop@gmail.com`.
+For developer inquiries and agent integrations, contact `support@vyop.in` or `vyop4shop@gmail.com`.
 

@@ -25,10 +25,10 @@ function isBoundary(line: string) {
 }
 
 function renderInline(text: string) {
-  return text.split(/(vyop4shop@gmail\.com|https:\/\/vyop\.in(?:\/privacy(?:-policy)?)?)/g).map((part, index) => {
-    if (part === "vyop4shop@gmail.com") {
+  return text.split(/(support@vyop\.in|vyop4shop@gmail\.com|https:\/\/vyop\.in(?:\/privacy(?:-policy)?)?)/g).map((part, index) => {
+    if (part === "support@vyop.in" || part === "vyop4shop@gmail.com") {
       return (
-        <a key={index} href="mailto:vyop4shop@gmail.com" className="font-medium text-[var(--brand-primary)] hover:underline">
+        <a key={index} href={`mailto:${part}`} className="font-medium text-[var(--brand-primary)] hover:underline">
           {part}
         </a>
       );

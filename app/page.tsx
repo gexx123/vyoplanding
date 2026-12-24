@@ -123,7 +123,7 @@ export default function Home() {
                       "name": "Shaikhu"
                     },
                     "datePublished": "2026-12-22",
-                    "reviewBody": "Vyop has made managing my kirana store much easier. Earlier, keeping track of inventory and product categories took a lot of manual effort, but now everything stays neatly organized in one place. Setting up my online catalog was also super quick, and the fact that it supports both barcode scanning and loose (unbarcoded) items with AI vision is a big plus. The digital ledger and voice billing features work smoothly and save time at the counter. Definitely recommend it to other shopkeepers."
+                    "reviewBody": "Vyop has made managing my kirana store much easier. Earlier, keeping track of inventory and product categories took a lot of manual effort, but now everything stays neatly organized in one place. Setting up my online catalog was also super quick, and the fact that it supports both barcode scanning and loose (unbarcoded) items with AI vision is a big plus. The digital ledger and voice billing features work smoothly and save time at the counter. Definitely recommend it to other shopkeepers..."
                   },
                   {
                     "@type": "Review",
@@ -148,7 +148,7 @@ export default function Home() {
                     },
                     "author": {
                       "@type": "Person",
-                      "name": "Faisal Qureshi"
+                      "name": "faisal Qureshi"
                     },
                     "datePublished": "2026-10-15",
                     "reviewBody": "With vyop I can now add items and scan bills in seconds I like the barcode and no barcode feature when a product doesn't have a barcode, it can still scan it . Vyop is making my shop run smoothly."
@@ -193,7 +193,7 @@ export default function Home() {
                       "name": "Sahil Kumar"
                     },
                     "datePublished": "2026-06-21",
-                    "reviewBody": "Very good app for all kind of shop, here you can manage inventory, bills, expenses, credits and more, nice user interface and experience. app working very well and fast. and the AI makes it more easy to use for the people who don't know much english and features they can just do any task by their voice that makes it incredible. Really nice work and great app."
+                    "reviewBody": "Very good app for all kind of shop, here you can manage inventory, bills, expenses, credits and more, nice user interface and experience. app working very well and fast. and the AI makes it more easy to use for the people who don't know much english and features they can just do any task by their voice that makes it incredible. Really nice work and great app. 👍"
                   },
                   {
                     "@type": "Review",
@@ -277,7 +277,21 @@ export default function Home() {
                       "name": "SANDEEP BARWASIYA"
                     },
                     "datePublished": "2026-10-11",
-                    "reviewBody": "nice"
+                    "reviewBody": "nice 🙂👍👍👍"
+                  },
+                  {
+                    "@type": "Review",
+                    "reviewRating": {
+                      "@type": "Rating",
+                      "ratingValue": "5",
+                      "bestRating": "5"
+                    },
+                    "author": {
+                      "@type": "Person",
+                      "name": "vivek kumawat"
+                    },
+                    "datePublished": "2026-07-14",
+                    "reviewBody": "💯👍"
                   }
                 ]
               },

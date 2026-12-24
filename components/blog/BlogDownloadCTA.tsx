@@ -69,7 +69,7 @@ export default function BlogDownloadCTA({ postTitle }: { postTitle?: string }) {
           </a>
 
           <p className="text-xs text-white/60 flex items-center gap-1.5">
-            <span className="text-amber-400">★★★★★</span> 4.9 Rating • 100% Free Forever
+            <span className="text-amber-400">★★★★★</span> 4.8 Rating • 100% Free Forever
           </p>
 
           <div className="text-center mt-2">

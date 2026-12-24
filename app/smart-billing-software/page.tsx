@@ -295,10 +295,7 @@ export default function SmartBillingSoftwarePage() {
             rel="noopener noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-black text-white font-bold text-lg hover:scale-[1.02] transition-all shadow-xl"
           >
-            <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24">
-              <path d="M3.609 1.814L13.792 12 3.61 22.186c-.19-.18-.3-.43-.3-.71V2.524c0-.28.11-.53.3-.71zm10.89 10.89l2.36 2.36-11.89 6.87 9.53-9.23zm0-1.41L4.97 2.06l11.89 6.87-2.36 2.36zm1.41.71l2.87-1.66c.82-.47.82-1.24 0-1.71l-2.87-1.66-2.12 2.12 2.12 2.91z" />
-            </svg>
-            Download Free Android App
+            Download Free on Google Play
           </a>
 
           <a

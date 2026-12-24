@@ -73,9 +73,6 @@ export default function ToolDownloadCTA({ toolName, appFeature }: ToolDownloadCT
               fontFamily: "var(--font-display)",
             }}
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.302 2.302-2.302 2.302-2.624-2.302 2.624-2.302zM5.864 2.658L16.8 8.99l-2.302 2.302-8.635-8.635z" />
-            </svg>
             Get Free App
           </a>
         </div>
